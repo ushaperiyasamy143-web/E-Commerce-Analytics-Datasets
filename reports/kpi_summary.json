@@ -1,0 +1,323 @@
+{
+  "kpis": {
+    "total_orders": 100000,
+    "total_order_value_inr": 59099440.0,
+    "average_order_value_inr": 590.9944,
+    "average_delivery_time_minutes": 29.53614,
+    "total_customers": 9000,
+    "average_service_rating": 3.24079,
+    "total_refund_requests": 45819,
+    "refund_request_percentage": 45.818999999999996,
+    "delayed_orders": 13672,
+    "delivery_delay_percentage": 13.672,
+    "on_time_orders": 86328,
+    "on_time_delivery_percentage": 86.328,
+    "customer_satisfaction_percentage": 46.477000000000004,
+    "breakdowns": {
+      "platform": [
+        {
+          "platform": "Blinkit",
+          "orders": 33424,
+          "total_order_value_inr": 19705084,
+          "average_order_value_inr": 589.5489468645285,
+          "average_delivery_time_minutes": 29.47489827668741,
+          "average_service_rating": 3.233843944471039,
+          "refund_requests": 15353,
+          "refund_request_percentage": 45.93405935854476,
+          "delayed_orders": 4473,
+          "delivery_delay_percentage": 13.382599329822881
+        },
+        {
+          "platform": "JioMart",
+          "orders": 33127,
+          "total_order_value_inr": 19562372,
+          "average_order_value_inr": 590.5265191535606,
+          "average_delivery_time_minutes": 29.634497539771182,
+          "average_service_rating": 3.2451474627946992,
+          "refund_requests": 15178,
+          "refund_request_percentage": 45.8176110121653,
+          "delayed_orders": 4580,
+          "delivery_delay_percentage": 13.825580342318954
+        },
+        {
+          "platform": "Swiggy Instamart",
+          "orders": 33449,
+          "total_order_value_inr": 19831984,
+          "average_order_value_inr": 592.9021495410924,
+          "average_delivery_time_minutes": 29.499925259350054,
+          "average_service_rating": 3.2434153487398727,
+          "refund_requests": 15288,
+          "refund_request_percentage": 45.705402254178004,
+          "delayed_orders": 4619,
+          "delivery_delay_percentage": 13.80908248378128
+        }
+      ],
+      "product_category": [
+        {
+          "product_category": "Beverages",
+          "orders": 16536,
+          "total_order_value_inr": 9086669,
+          "average_order_value_inr": 549.5082849540397,
+          "average_delivery_time_minutes": 29.503567972907597,
+          "average_service_rating": 3.2475810353168844,
+          "refund_requests": 7549,
+          "refund_request_percentage": 45.651910982099665,
+          "delayed_orders": 2236,
+          "delivery_delay_percentage": 13.522012578616351
+        },
+        {
+          "product_category": "Dairy",
+          "orders": 16857,
+          "total_order_value_inr": 7610522,
+          "average_order_value_inr": 451.4754701311028,
+          "average_delivery_time_minutes": 29.56065729370588,
+          "average_service_rating": 3.242688497360147,
+          "refund_requests": 7691,
+          "refund_request_percentage": 45.6249629234146,
+          "delayed_orders": 2312,
+          "delivery_delay_percentage": 13.715370469241265
+        },
+        {
+          "product_category": "Fruits & Vegetables",
+          "orders": 16632,
+          "total_order_value_inr": 6246517,
+          "average_order_value_inr": 375.5722101972102,
+          "average_delivery_time_minutes": 29.55146705146705,
+          "average_service_rating": 3.23003848003848,
+          "refund_requests": 7692,
+          "refund_request_percentage": 46.24819624819625,
+          "delayed_orders": 2290,
+          "delivery_delay_percentage": 13.76863876863877
+        },
+        {
+          "product_category": "Grocery",
+          "orders": 16737,
+          "total_order_value_inr": 14194055,
+          "average_order_value_inr": 848.064467945271,
+          "average_delivery_time_minutes": 29.58068949035072,
+          "average_service_rating": 3.217840712194539,
+          "refund_requests": 7811,
+          "refund_request_percentage": 46.66905658122722,
+          "delayed_orders": 2313,
+          "delivery_delay_percentage": 13.819680946406166
+        },
+        {
+          "product_category": "Personal Care",
+          "orders": 16533,
+          "total_order_value_inr": 17395601,
+          "average_order_value_inr": 1052.1744994858768,
+          "average_delivery_time_minutes": 29.571584104518237,
+          "average_service_rating": 3.2531301034295046,
+          "refund_requests": 7517,
+          "refund_request_percentage": 45.4666424726305,
+          "delayed_orders": 2254,
+          "delivery_delay_percentage": 13.633339381842378
+        },
+        {
+          "product_category": "Snacks",
+          "orders": 16705,
+          "total_order_value_inr": 4566076,
+          "average_order_value_inr": 273.33588745884464,
+          "average_delivery_time_minutes": 29.448668063454054,
+          "average_service_rating": 3.253636635737803,
+          "refund_requests": 7559,
+          "refund_request_percentage": 45.24992517210416,
+          "delayed_orders": 2267,
+          "delivery_delay_percentage": 13.570787189464232
+        }
+      ]
+    },
+    "feedback_counts": [
+      {
+        "feedback": "Easy to order, loved it!",
+        "orders": 7791
+      },
+      {
+        "feedback": "Good quality products.",
+        "orders": 7789
+      },
+      {
+        "feedback": "Excellent experience!",
+        "orders": 7784
+      },
+      {
+        "feedback": "Very satisfied with the service.",
+        "orders": 7740
+      },
+      {
+        "feedback": "Wrong item delivered.",
+        "orders": 7738
+      },
+      {
+        "feedback": "Items missing from order.",
+        "orders": 7737
+      },
+      {
+        "feedback": "Fast delivery, great service!",
+        "orders": 7715
+      },
+      {
+        "feedback": "Packaging could be better.",
+        "orders": 7704
+      },
+      {
+        "feedback": "Quick and reliable!",
+        "orders": 7658
+      },
+      {
+        "feedback": "Delivery person was rude.",
+        "orders": 7643
+      },
+      {
+        "feedback": "Very late delivery, not happy.",
+        "orders": 7592
+      },
+      {
+        "feedback": "Not fresh, disappointed.",
+        "orders": 7580
+      },
+      {
+        "feedback": "Horrible experience, never ordering again.",
+        "orders": 7529
+      }
+    ],
+    "feedback_summary": [
+      {
+        "customer_feedback": "Delivery person was rude.",
+        "orders": 7643,
+        "average_service_rating": 2.0,
+        "refund_requests": 7643,
+        "refund_request_percentage": 100.0
+      },
+      {
+        "customer_feedback": "Easy to order, loved it!",
+        "orders": 7791,
+        "average_service_rating": 5.0,
+        "refund_requests": 0,
+        "refund_request_percentage": 0.0
+      },
+      {
+        "customer_feedback": "Excellent experience!",
+        "orders": 7784,
+        "average_service_rating": 5.0,
+        "refund_requests": 0,
+        "refund_request_percentage": 0.0
+      },
+      {
+        "customer_feedback": "Fast delivery, great service!",
+        "orders": 7715,
+        "average_service_rating": 5.0,
+        "refund_requests": 0,
+        "refund_request_percentage": 0.0
+      },
+      {
+        "customer_feedback": "Good quality products.",
+        "orders": 7789,
+        "average_service_rating": 4.0,
+        "refund_requests": 0,
+        "refund_request_percentage": 0.0
+      },
+      {
+        "customer_feedback": "Horrible experience, never ordering again.",
+        "orders": 7529,
+        "average_service_rating": 1.0,
+        "refund_requests": 7529,
+        "refund_request_percentage": 100.0
+      },
+      {
+        "customer_feedback": "Items missing from order.",
+        "orders": 7737,
+        "average_service_rating": 2.0,
+        "refund_requests": 7737,
+        "refund_request_percentage": 100.0
+      },
+      {
+        "customer_feedback": "Not fresh, disappointed.",
+        "orders": 7580,
+        "average_service_rating": 2.0,
+        "refund_requests": 7580,
+        "refund_request_percentage": 100.0
+      },
+      {
+        "customer_feedback": "Packaging could be better.",
+        "orders": 7704,
+        "average_service_rating": 3.0,
+        "refund_requests": 0,
+        "refund_request_percentage": 0.0
+      },
+      {
+        "customer_feedback": "Quick and reliable!",
+        "orders": 7658,
+        "average_service_rating": 5.0,
+        "refund_requests": 0,
+        "refund_request_percentage": 0.0
+      },
+      {
+        "customer_feedback": "Very late delivery, not happy.",
+        "orders": 7592,
+        "average_service_rating": 2.0,
+        "refund_requests": 7592,
+        "refund_request_percentage": 100.0
+      },
+      {
+        "customer_feedback": "Very satisfied with the service.",
+        "orders": 7740,
+        "average_service_rating": 5.0,
+        "refund_requests": 0,
+        "refund_request_percentage": 0.0
+      },
+      {
+        "customer_feedback": "Wrong item delivered.",
+        "orders": 7738,
+        "average_service_rating": 1.0,
+        "refund_requests": 7738,
+        "refund_request_percentage": 100.0
+      }
+    ],
+    "delay_breakdown": [
+      {
+        "delivery_delay": "No",
+        "orders": 86328,
+        "average_service_rating": 3.2424358261514223,
+        "refund_requests": 39521,
+        "refund_request_percentage": 45.78004818830507
+      },
+      {
+        "delivery_delay": "Yes",
+        "orders": 13672,
+        "average_service_rating": 3.2303978935049735,
+        "refund_requests": 6298,
+        "refund_request_percentage": 46.06495026331188
+      }
+    ]
+  },
+  "cleaning_audit": {
+    "input_rows": 100000,
+    "output_rows": 100000,
+    "exact_duplicate_rows_removed": 0,
+    "missing_values_before": {
+      "Order ID": 0,
+      "Customer ID": 0,
+      "Platform": 0,
+      "Order Date & Time": 0,
+      "Delivery Time (Minutes)": 0,
+      "Product Category": 0,
+      "Order Value (INR)": 0,
+      "Customer Feedback": 0,
+      "Service Rating": 0,
+      "Delivery Delay": 0,
+      "Refund Requested": 0
+    },
+    "invalid_numeric_values": {
+      "delivery_time_minutes": 0,
+      "order_value_inr": 0,
+      "service_rating": 0
+    },
+    "invalid_order_ids": 0,
+    "invalid_order_values": 0,
+    "negative_delivery_times": 0,
+    "invalid_service_ratings": 0,
+    "unparsed_datetime_values": 100000,
+    "duplicate_order_ids": 0
+  }
+}

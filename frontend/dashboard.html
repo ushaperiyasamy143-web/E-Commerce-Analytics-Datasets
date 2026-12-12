@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive analysis of e-commerce delivery orders, service, and refunds.">
+  <title>Delivery Analytics | Overview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <a class="brand" href="dashboard.html"><span class="brand-mark">ED</span><span>E-Commerce<br>Delivery Analytics</span></a>
+      <div class="nav-caption">WORKSPACE</div>
+      <nav aria-label="Dashboard sections">
+        <button class="nav-link active" data-view="overview"><span>◫</span>Executive Overview</button>
+        <button class="nav-link" data-view="platform"><span>▤</span>Platform Analysis</button>
+        <button class="nav-link" data-view="delivery"><span>◷</span>Delivery Performance</button>
+        <button class="nav-link" data-view="product"><span>▦</span>Product Analysis</button>
+        <button class="nav-link" data-view="satisfaction"><span>♡</span>Customer Satisfaction</button>
+        <button class="nav-link" data-view="refund"><span>↻</span>Refund Analysis</button>
+      </nav>
+      <div class="sidebar-foot"><span class="status-dot"></span><span>Source dataset</span><small id="data-status">Loading data…</small></div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar">
+        <div><p class="eyebrow">ANALYTICS WORKSPACE</p><h1 id="page-title">Executive Overview</h1></div>
+        <div class="topbar-meta"><span class="live-badge"><i></i> Dataset-driven</span><span id="record-count">— records</span></div>
+      </header>
+      <section class="filter-bar" aria-label="Dashboard filters">
+        <label>Platform<select id="platform-filter"><option value="">All platforms</option></select></label>
+        <label>Product category<select id="category-filter"><option value="">All categories</option></select></label>
+        <label id="date-filter-from-wrap" hidden>Order date from<input id="date-from-filter" type="date"></label>
+        <label id="date-filter-to-wrap" hidden>Order date to<input id="date-to-filter" type="date"></label>
+        <button id="reset-filters" class="button-secondary" type="button">Reset filters</button>
+      </section>
+      <div id="alert" class="alert" role="status" hidden></div>
+      <div id="dashboard-content">
+        <section class="view-panel active" id="view-overview">
+          <div class="section-intro"><div><p class="eyebrow">BUSINESS SNAPSHOT</p><h2>Overview at a glance</h2></div><p class="section-note">Metrics update with the filters above.</p></div>
+          <div class="kpi-grid" id="overview-kpis"></div>
+          <div class="chart-grid">
+            <article class="card chart-card"><div class="card-heading"><div><h3>Orders by platform</h3><p>Order volume comparison</p></div></div><div class="chart-wrap"><canvas id="overview-platform"></canvas></div></article>
+            <article class="card chart-card"><div class="card-heading"><div><h3>Order value by platform</h3><p>Total value in INR</p></div></div><div class="chart-wrap"><canvas id="overview-value"></canvas></div></article>
+            <article class="card chart-card"><div class="card-heading"><div><h3>Delivery status</h3><p>Reported delay flag</p></div></div><div class="chart-wrap"><canvas id="overview-delay"></canvas></div></article>
+            <article class="card chart-card"><div class="card-heading"><div><h3>Service rating mix</h3><p>Count of each rating</p></div></div><div class="chart-wrap"><canvas id="overview-rating"></canvas></div></article>
+          </div>
+        </section>
+        <section class="view-panel" id="view-platform">
+          <div class="section-intro"><div><p class="eyebrow">CHANNEL COMPARISON</p><h2>Platform Analysis</h2></div><p class="section-note">Compare order value, delivery speed, and service ratings.</p></div>
+          <div class="kpi-grid" id="platform-kpis"></div>
+          <div class="chart-grid">
+            <article class="card chart-card"><div class="card-heading"><div><h3>Platform performance</h3><p>Mean delivery time and rating</p></div></div><div class="chart-wrap"><canvas id="platform-performance"></canvas></div></article>
+            <article class="card chart-card"><div class="card-heading"><div><h3>Average order value</h3><p>INR per order</p></div></div><div class="chart-wrap"><canvas id="platform-aov"></canvas></div></article>
+          </div>
+          <article class="card table-card"><div class="card-heading"><div><h3>Platform comparison</h3><p>Computed from filtered records</p></div></div><div class="table-scroll"><table id="platform-table"></table></div></article>
+        </section>
+        <section class="view-panel" id="view-delivery">
+          <div class="section-intro"><div><p class="eyebrow">FULFILLMENT HEALTH</p><h2>Delivery Performance</h2></div><p class="section-note">Delay status uses the source dataset’s Delivery Delay field.</p></div>
+          <div class="kpi-grid" id="delivery-kpis"></div>
+          <div class="chart-grid">
+            <article class="card chart-card"><div class="card-heading"><div><h3>Delivery time distribution</h3><p>Order counts by time band</p></div></div><div class="chart-wrap"><canvas id="delivery-distribution"></canvas></div></article>
+            <article class="card chart-card"><div class="card-heading"><div><h3>Average delivery time by platform</h3><p>Minutes, lower is faster</p></div></div><div class="chart-wrap"><canvas id="delivery-platform"></canvas></div></article>
+          </div>
+        </section>
+        <section class="view-panel" id="view-product">
+          <div class="section-intro"><div><p class="eyebrow">CATEGORY MIX</p><h2>Product Analysis</h2></div><p class="section-note">Category rankings and value are calculated from orders.</p></div>
+          <div class="kpi-grid" id="product-kpis"></div>
+          <div class="chart-grid">
+            <article class="card chart-card"><div class="card-heading"><div><h3>Orders by category</h3><p>Order volume</p></div></div><div class="chart-wrap"><canvas id="product-orders"></canvas></div></article>
+            <article class="card chart-card"><div class="card-heading"><div><h3>Order value by category</h3><p>Total INR</p></div></div><div class="chart-wrap"><canvas id="product-value"></canvas></div></article>
+            <article class="card chart-card"><div class="card-heading"><div><h3>Refund rate by category</h3><p>Share of requests (%)</p></div></div><div class="chart-wrap"><canvas id="product-refunds"></canvas></div></article>
+          </div>
+        </section>
+        <section class="view-panel" id="view-satisfaction">
+          <div class="section-intro"><div><p class="eyebrow">CUSTOMER EXPERIENCE</p><h2>Customer Satisfaction</h2></div><p class="section-note">Ratings and feedback are descriptive; they do not imply causation.</p></div>
+          <div class="kpi-grid" id="satisfaction-kpis"></div>
+          <div class="chart-grid">
+            <article class="card chart-card"><div class="card-heading"><div><h3>Service rating distribution</h3><p>Rating count</p></div></div><div class="chart-wrap"><canvas id="satisfaction-rating"></canvas></div></article>
+            <article class="card chart-card"><div class="card-heading"><div><h3>Feedback themes</h3><p>Frequency of the feedback text</p></div></div><div class="chart-wrap chart-tall"><canvas id="satisfaction-feedback"></canvas></div></article>
+            <article class="card chart-card"><div class="card-heading"><div><h3>Delay status vs rating</h3><p>Ratings grouped by reported delay</p></div></div><div class="chart-wrap"><canvas id="satisfaction-delay"></canvas></div></article>
+          </div>
+        </section>
+        <section class="view-panel" id="view-refund">
+          <div class="section-intro"><div><p class="eyebrow">POST-ORDER SERVICE</p><h2>Refund Analysis</h2></div><p class="section-note">Refund request flag is analyzed as supplied.</p></div>
+          <div class="kpi-grid" id="refund-kpis"></div>
+          <div class="chart-grid">
+            <article class="card chart-card"><div class="card-heading"><div><h3>Refund requests by platform</h3><p>Request count</p></div></div><div class="chart-wrap"><canvas id="refund-platform"></canvas></div></article>
+            <article class="card chart-card"><div class="card-heading"><div><h3>Refund requests by category</h3><p>Request count</p></div></div><div class="chart-wrap"><canvas id="refund-category"></canvas></div></article>
+            <article class="card chart-card"><div class="card-heading"><div><h3>Refund share</h3><p>Yes / No source values</p></div></div><div class="chart-wrap"><canvas id="refund-share"></canvas></div></article>
+          </div>
+        </section>
+        <article class="card table-card data-table-card">
+          <div class="card-heading"><div><h3>Filtered order records</h3><p id="table-caption">Showing a sample of matching rows</p></div><span class="table-badge">Processed dataset</span></div>
+          <div class="table-scroll"><table id="orders-table"></table></div>
+        </article>
+        <footer class="footer-note">Source: supplied e-commerce delivery CSV. Date controls are shown only when valid calendar dates are present.</footer>
+      </div>
+    </main>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/dashboard.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
