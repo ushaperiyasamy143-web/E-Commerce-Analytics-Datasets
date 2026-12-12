@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # E-Commerce Delivery Analytics
 
 End-to-end, dataset-driven delivery analytics project using Python, pandas, HTML, CSS, JavaScript, and Chart.js.
@@ -41,3 +42,7 @@ Open `http://localhost:8000/frontend/`. Serve the root over HTTP because browser
 - `reports/`: generated exploration, analysis, visualization, KPI, insights, recommendations, and charts.
 
 See [business requirements](business/business_requirements.md), [functional requirements](documents/functional_requirements.md), and [KPI definitions](business/kpi_definitions.md).
+=======
+# E-Commerce-Analytics-Datasets
+E-Commerce Analysis is a data analytics project used to analyze online shopping data. It helps understand customer behavior, product sales, revenue, orders, and business performance.
+>>>>>>> 215fe948c28433a2120104020d3607b563573535
